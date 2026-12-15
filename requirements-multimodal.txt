@@ -1,0 +1,12 @@
+# Versions tested with multimodal_rag.py and multimodalopenai.ipynb on Python 3.12
+ipykernel==7.4.0
+langchain==1.7.0
+langchain-core==1.9.5
+langchain-openai==1.8.10
+langchain-text-splitters==1.2.0
+numpy==2.5.5
+pillow==13.0.0
+pymupdf==2.2
+python-dotenv==1.2.4
+torch==2.15.0
+transformers==4.57.6
